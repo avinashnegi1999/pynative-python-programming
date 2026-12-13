@@ -16,3 +16,11 @@
 
 # Write your code below.
 
+# revesion=====================================================
+text = "42"
+
+
+print(text.ljust(5, "-"))  # 42---
+print(text.rjust(5, "-"))  # ---42
+print(text.center(5, "-"))  # -42--
+print(text.zfill(5))  # 00042

@@ -16,3 +16,15 @@
 
 # Write your code below.
 
+numbers = input("Enter the numbers: ")
+
+list_numbers = []
+
+numbers = numbers.replace(",", "")  # Remove commas: "78.6 78.6 85.3 1.2 3.5"
+
+numbers = numbers.split()  # Split into individual strings.
+
+for i in numbers:
+    list_numbers.append(float(i))  # Convert each string into a float.
+
+print(list_numbers)

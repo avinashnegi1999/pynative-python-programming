@@ -18,3 +18,8 @@
 
 # Write your code below.
 
+# Center-align text within a 40-character field using hyphens.
+
+text = "REPORT SUMMARY"
+
+print(text.center(40, "-"))  # Syntax: string.center(width, fillchar)

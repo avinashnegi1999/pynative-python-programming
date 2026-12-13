@@ -16,3 +16,6 @@
 
 # Write your code below.
 
+num = int(input("Enter the decimal number: "))
+
+print(hex(num)[2:])

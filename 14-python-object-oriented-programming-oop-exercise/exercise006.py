@@ -1,9 +1,13 @@
 # ========question========
 # Exercise 6: Bank Account with Deposit & Overdraw Protection
 #
-# Problem Statement: Write a Python program to create a BankAccount class with a balance attribute and two methods: deposit(amount) that adds funds to the balance, and withdraw(amount) that deducts funds but prevents the balance from going below zero.
+# Problem Statement: Write a Python program to create a BankAccount class with a balance attribute and two methods:
+# deposit(amount) that adds funds to the balance, and withdraw(amount) that deducts funds
+# but prevents the balance from going below zero.
 #
-# Purpose: Learn data validation and conditional logic inside instance methods. Preventing overdraw is a real-world business rule, and implementing it here teaches you how classes can enforce constraints on their own data, a core idea behind encapsulation in OOP.
+# Purpose: Learn data validation and conditional logic inside instance methods.
+# Preventing overdraw is a real-world business rule, and implementing it here teaches you how classes can enforce
+#  constraints on their own data, a core idea behind encapsulation in OOP.
 #
 # Given Input: Starting balance of 1000, deposit 500, withdraw 200, then attempt to withdraw 2000.
 #
@@ -22,3 +26,24 @@
 
 # Write your code below.
 
+
+class BankAccount:
+    def __init__(self, balance):
+        self.balance = balance
+
+    def deposit(self, amount):
+        self.balance += amount
+        print(f"Balance after deposit: {self.balance}")
+
+    def withdraw(self, amount):
+        if amount <= self.balance:
+            self.balance -= amount
+            print(f"Balance after withdrawal: {self.balance}")
+        else:
+            print(f"Insufficient funds. Current balance: {self.balance}")
+
+
+account = BankAccount(1000)
+account.deposit(500)
+account.withdraw(200)
+account.withdraw(2000)

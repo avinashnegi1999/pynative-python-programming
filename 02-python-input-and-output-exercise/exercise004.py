@@ -18,3 +18,10 @@
 
 # Write your code below.
 
+num = int(input("Enter the decimal number: "))
+
+binary = bin(num)[2:]
+# bin() is a built-in Python function that converts an integer into binary.
+# [2:] skips the first two characters ('0b').
+
+print(f"The binary representation of {num} is {binary}")

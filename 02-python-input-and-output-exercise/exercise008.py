@@ -20,3 +20,9 @@
 
 # Write your code below.
 
+
+num = 22
+den = 29
+
+result = (num / den) * 100
+print(f"{result:.2f}", "%")

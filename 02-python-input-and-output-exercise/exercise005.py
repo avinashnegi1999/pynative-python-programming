@@ -20,3 +20,22 @@
 
 # Write your code below.
 
+names = input("enter the names using spaces: ")
+
+names = names.split()
+
+
+print(len(names))
+
+for i in range(len(names)):
+    cap = names[i].capitalize()
+    print(f"Name{i+1}: ", cap)
+
+
+# # pynative solution ==================================================
+# # Taking multiple inputs in one go
+# str1, str2, str3 = input("Enter three names: ").split()
+
+# print('Name1:', str1)
+# print('Name2:', str2)
+# print('Name3:', str3)

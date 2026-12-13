@@ -13,8 +13,8 @@
 #
 # Name       Score
 # ----------------
-# Alice      85   
-# Bob        92   
+# Alice      85
+# Bob        92
 # Charlie    78
 #
 # Source: https://pynative.com/python-input-and-output-exercise/
@@ -26,3 +26,8 @@
 
 # Write your code below.
 
+names = ["Alice", "Bob", "Charlie"]
+scores = [85, 92, 78]
+
+for i in range(len(names)):
+    print(names[i].ljust(10), scores[i])
